@@ -1,1 +1,1 @@
-# Generative-Artifiicial
+# Generative-Artificial with Google Colab
